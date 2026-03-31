@@ -1,0 +1,6 @@
+numpy
+tensorflow
+tensorflow.keras.models 
+tensorflow.keras.layers
+tensorflow.keras.callbacks
+urllib.request
